@@ -1,153 +1,158 @@
-<!-- ANIMATED HEADER -->
-<div align="center">
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Pradeep&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Java%20Developer%20%7C%20AWS%20%7C%20DevOps&descAlignY=55&descSize=18" width="100%" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:0077B6&height=220&section=header&text=Pradeep&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20Developer%20%7C%20Software%20Developer&descAlignY=58&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=0:141E30,50:243B55,100:0077B6\&height=220\&section=header\&text=Pradeep\&fontSize=65\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=Java%20Developer%20%7C%20Software%20Developer\&descAlignY=58\&descSize=18)" width="100%" />
 
-# 👋 Hello, I'm Gunji Naga Venkata Pradeep
+# 👋 Hi, I'm Gunji Naga Venkata Pradeep
 
-### 💻 Aspiring Software Developer | Java | AWS | DevOps
+### 💻 Computer Science Graduate | Java Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Computer+Science+Graduate;Java+Developer;AWS+%26+DevOps+Enthusiast;Building+Real+World+Projects" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Java+Developer;Passionate+Problem+Solver;Full+Stack+Development+Enthusiast;Building+Creative+Projects;Always+Learning+Something+New](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Java+Developer;Passionate+Problem+Solver;Full+Stack+Development+Enthusiast;Building+Creative+Projects;Always+Learning+Something+New)" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/gnvpradeep123)
+\<p> \<a href="[https://github.com/gnvpradeep123](https://github.com/gnvpradeep123)"> \<img src="[https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge\&logo=github)"/> \</a> \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)"/> \</a> \</p>
 
-</div>
+\</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-<img align="right" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+\<table> \<tr> \<td width="65%" valign="center">
 
-- 🎓 Computer Science Graduate from Vel Tech University.
-- ☕ Interested in Java Development.
-- ☁️ Learning AWS and DevOps.
-- 🚀 Interested in building real-world applications.
-- 🌱 Continuously improving my technical skills.
-- 🎯 Goal: Become a skilled Software Developer.
+I'm **Pradeep**, a Computer Science graduate from Vel Tech University, passionate about software development and technology.
 
-<br clear="right"/>
+- 🎓 B.Tech in Computer Science and Engineering
+- ☕ Interested in Java Programming
+- 💡 Interested in Data Structures and Problem Solving
+- 🌐 Learning Full Stack Development
+- 🚀 Building practical real-world applications
+- 🎯 Aspiring Software Developer
+
+\</td> \<td width="35%" align="center">
+
+\<img src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" width="100%" />
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ My Technical Skills
 
-<div align="center">
+\<div align="center">
 
-### Programming & Web Development
+### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=java,html,css,bootstrap,mysql" />
+\<img src="[https://skillicons.dev/icons?i=java,python](https://skillicons.dev/icons?i=java,python)" />
 
-### Cloud & DevOps
+### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode" />
+\<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,js,react](https://skillicons.dev/icons?i=html,css,bootstrap,js,react)" />
 
-</div>
+### Database & Tools
+
+\<img src="[https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,idea](https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,idea)" />
+
+\</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+\<table> \<tr> \<td width="50%" valign="top">
 
-### 🌍 Geospatial Job Discovery
+\<h3>🌍 Geospatial Job Discovery\</h3>
 
-A location-based platform connecting informal workers with employers.
+A platform connecting informal workers and employers through location-based job discovery and communication.
 
-**Technology:** MERN Stack
+**Tech Stack:** MERN, MongoDB, Express, React, Node.js, Socket.IO
 
-</td>
-<td width="50%" valign="top">
+\</td>
+\<td width="50%" valign="top">
 
-### 💼 CareerBridge
+\<h3>💼 CareerBridge\</h3>
 
-A career guidance platform designed to help students discover opportunities.
+A career guidance platform designed to help students explore opportunities and improve their skills.
 
-**Technology:** Java
+**Tech Stack:** Java, Spring Boot, HTML, CSS
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-### 🛒 Product Website
+\<h3>🧠 Brain Tumor Detection\</h3>
 
-A responsive product landing page with product details and pricing.
+An image classification project using deep learning to identify brain tumor categories from MRI images.
 
-**Technology:** HTML, Bootstrap
+**Tech Stack:** Python, CNN, Deep Learning
 
-</td>
-<td width="50%" valign="top">
+\</td>
+\<td width="50%" valign="top">
 
-### 🧠 Brain Tumor Detection
+\<h3>🛒 Responsive Product Website\</h3>
 
-An image-based brain tumor classification project.
+A modern and responsive product landing page with product details, pricing and purchase buttons.
 
-**Technology:** Python, CNN, Deep Learning
+**Tech Stack:** HTML, Bootstrap 5
 
-</td>
-</tr>
-</table>
+\</td> \</tr> \</table>
 
 ---
 
 ## 🎓 Education
 
-**B.Tech – Computer Science and Engineering**
+**Bachelor of Technology – Computer Science and Engineering**
 
-Vel Tech University
+🏫 Vel Tech University
 
 ---
 
 ## 🏆 Achievements
 
-- 🥉 3rd Prize – Tantraz Tech Fest.
+- 🥉 3rd Prize – Tantraz Tech Fest, Vel Tech University.
 - 🏅 Top 20 – Codeathon among 300+ participants.
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub Statistics
 
-<div align="center">
+\<div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=gnvpradeep123&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="100%" />
+\<img src="[https://github-readme-stats.vercel.app/api?username=gnvpradeep123&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=gnvpradeep123\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" width="100%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gnvpradeep123&layout=compact&theme=tokyonight&hide_border=true" width="100%" />
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gnvpradeep123&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=gnvpradeep123\&layout=compact\&theme=tokyonight\&hide_border=true)" width="100%" />
 
-<img src="https://streak-stats.demolab.com?user=gnvpradeep123&theme=tokyonight&hide_border=true" width="100%" />
-
-</div>
+\</div>
 
 ---
 
-## 📈 Contribution Graph
+## 📈 My Contribution Graph
 
-<div align="center">
+\<div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gnvpradeep123&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=gnvpradeep123&bg_color=1a1b27&color=70a5fd&line=38bdae&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=gnvpradeep123\&bg_color=1a1b27\&color=70a5fd\&line=38bdae\&point=ffffff\&area=true\&hide_border=true)" width="100%" />
 
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/gnvpradeep123)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+## 🤝 Let's Connect
 
-### ⭐ Thanks for visiting my profile!
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
+\<a href="[https://github.com/gnvpradeep123](https://github.com/gnvpradeep123)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
 
-</div>
+\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+
+\<a href="mailto\:yourmail\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
+
+\<br/>\<br/>
+
+**💙 Thanks for visiting my GitHub profile!**
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:0077B6&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:141E30,50:243B55,100:0077B6\&height=120\&section=footer)" width="100%" />
+
+\</div>
