@@ -44,7 +44,7 @@
 
 ### Backend and Database
 
-<img src="https://skillicons.dev/icons?i=php,mysql&perline=6" alt="Backend Skills" />
+<img src="https://skillicons.dev/icons?i=jdbc,mysql&perline=6" alt="Backend Skills" />
 
 ### Tools and Technologies
 
