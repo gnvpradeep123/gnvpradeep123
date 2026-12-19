@@ -43,8 +43,8 @@ Vel Tech University
 ### 🤝 Connect With Me
 
 - GitHub: https://github.com/gnvpradeep123
-- LinkedIn: Add your LinkedIn URL
-- Email: Add your professional email
+- LinkedIn:https://www.linkedin.com/in/nagavenkatapradeep-gunji?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- Email: gnvpradeep425@gmail.com
 
 ---
 
