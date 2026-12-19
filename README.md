@@ -72,7 +72,7 @@ A responsive product page designed using Bootstrap.
 
 A web-based application for managing user information.
 
-**Technologies:** PHP, MySQL, HTML, CSS
+**Technologies:**  MySQL, HTML, CSS
 
 **Features:**
 - User management
@@ -82,25 +82,11 @@ A web-based application for managing user information.
 
 ---
 
-## 📊 GitHub Statistics
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=gnvpradeep123&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Stats" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gnvpradeep123&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages" />
-
-</div>
 
 ---
 
-## 🔥 GitHub Streak
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=gnvpradeep123&theme=tokyonight&hide_border=true" width="95%" alt="GitHub Streak" />
-
-</div>
 
 ---
 
