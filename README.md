@@ -42,9 +42,17 @@
 
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js&perline=6" alt="Frontend Skills" />
 
-### Backend and Database
 
-<img src="https://skillicons.dev/icons?i=jdbc,mysql&perline=6" alt="Backend Skills" />
+### Database Connectivity & SQL
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/JDBC-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="JDBC" />
+
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logoColor=white" alt="SQL" />
+
+</div>
+
 
 ### Tools and Technologies
 
