@@ -80,16 +80,6 @@ A web-based application for managing user information.
 - Record management
 - User-friendly interface
 
----
-
-
-
----
-
-
-
----
-
 ## 🎯 Currently Learning
 
 - Core Java
@@ -100,7 +90,6 @@ A web-based application for managing user information.
 - Problem Solving
 
 ---
-
 ## 🤝 Connect With Me
 
 <div align="center">
@@ -109,11 +98,16 @@ A web-based application for managing user information.
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
+<a href="https://www.linkedin.com/in/nagavenkatapradeep-gunji">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+
+<a href="mailto:gnvpradeep425@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
+
 </div>
 
----
-
-<div align="center">
 
 ### 💡 Developer Mindset
 
